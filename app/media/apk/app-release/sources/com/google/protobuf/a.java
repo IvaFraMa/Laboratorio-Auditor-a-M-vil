@@ -1,0 +1,4 @@
+package com.google.protobuf;
+/* loaded from: classes.dex */
+public abstract class a implements Cloneable {
+}
